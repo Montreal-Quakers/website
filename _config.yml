@@ -55,12 +55,12 @@ redalert_pages:
   #   redalert_text-en: alert/bienvenue-welcome-covid.md
   #    For holiday closings
   ### XMAS
-  # - translationID: home
-  #   redalert_text-en: alert/en-xmas-closing-greene.md
-  #   redalert_text-fr: alert/fr-xmas-closing-greene.md
-  # - translationID: greene-centre
-  #   redalert_text-en: alert/en-xmas-closing-greene.md
-  #   redalert_text-fr: alert/fr-xmas-closing-greene.md
+  - translationID: home
+    redalert_text-en: alert/en-xmas-closing-greene.md
+    redalert_text-fr: alert/fr-xmas-closing-greene.md
+  - translationID: greene-centre
+    redalert_text-en: alert/en-xmas-closing-greene.md
+    redalert_text-fr: alert/fr-xmas-closing-greene.md
   ### EASTER
   # - translationID: home
   #   redalert_text-en: alert/en-easter-closing-greene.md
