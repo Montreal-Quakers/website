@@ -1,1 +1,1 @@
-Le Centre Greene sera fermé les 20 et le 27 décembre 2026. Nos réunions se tiendront sur Zoom. [Contactez-nous](/contact-fr) pour recevoir le lien. Nous serons de retour au Centre Greene le 3 janvier 2027.
+Le Centre Greene sera fermé les 20 et le 27 décembre 2026. Nos réunions se tiendront sur le nouveau lien Zoom. [Contactez-nous](/contact-fr) pour recevoir le lien. Nous serons de retour au Centre Greene le 3 janvier 2027.
